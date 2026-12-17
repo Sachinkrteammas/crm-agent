@@ -924,6 +924,15 @@ export default function AgentDashboard() {
             <button className="btn outline" onClick={() => navigate("/ob_call")}>
               OB Call
             </button>
+
+            <button
+              className="btn outline"
+              onClick={() =>
+                navigate(`/local-guru?phone_number=${encodeURIComponent(msisdn || "")}`)
+              }
+            >
+              Local Guru
+            </button>
           </div>
         </div>
 

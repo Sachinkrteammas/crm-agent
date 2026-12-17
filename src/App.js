@@ -77,6 +77,7 @@ import RealTimeDashboard from "./pages/RealTimeDashboard";
 import CompanyRegistration from "./pages/company-registration";
 import OfflineTaggingPage from "./pages/OfflineTaggingPage";
 import OBCallPage from "./pages/OBCallPage";
+import LocalGuru from "./pages/LocalGuru";
 
 function App() {
 
@@ -173,6 +174,8 @@ function App() {
 
 
       <Route element={<ProtectedRoute />}>
+      <Route path="/local-guru" element={<LocalGuru />} />
+
           <Route element={<Layout />}>
               <Route path="/dashboard" element={<Dashboard />} />
               <Route path="/real_time_report" element={<RealTimeDashboard />} />
